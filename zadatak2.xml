@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<student>
+    <ime>Fabijan</ime>
+    <prezime>Starčević</prezime>
+    <jmbg>2258832258837</jmbg>
+    <datum_rodenja>12.05.2005.</datum_rodenja>
+    <godina_studija>2</godina_studija>
+    <studijski_program>Informatika</studijski_program>
+
+    <kontakt>
+        <email>fabijstarcevic@tvz.hr</email>
+        <telefon>099225883</telefon>
+    </kontakt>
+
+    <studij>
+        <kolegij>
+            <naziv_kolegija>Matematika 2</naziv_kolegija>
+            <ime_profesora>Adrian Newey</ime_profesora>
+            <broj_ects>5</broj_ects>
+        </kolegij>
+
+        <kolegij>
+            <naziv_kolegija>Uvod u mreže računala</naziv_kolegija>
+            <ime_profesora>Oliver Bearman</ime_profesora>
+            <broj_ects>3</broj_ects>
+        </kolegij>
+
+        <kolegij>
+            <naziv_kolegija>Objektno orijentirano programiranje</naziv_kolegija>
+            <ime_profesora>James Wowles</ime_profesora>
+            <broj_ects>5</broj_ects>
+        </kolegij>
+        
+</student>
